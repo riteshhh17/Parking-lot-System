@@ -27,13 +27,13 @@ A simple **Parking Lot Management System** built using C++ and Object-Oriented P
 Compile:
 
 ```bash
-g++ -std=c++17 main.cpp -o parking
+g++ -std=c++17 main.cpp -o Main
 ```
 
 Run:
 
 ```bash
-./parking
+./Main
 ```
 
 ## Project Purpose
